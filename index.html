@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Birthday QR</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <style>
+    body {
+      text-align: center;
+      margin-top: 50px;
+      font-family: 'Verdana', sans-serif;
+    }
+    h2 {
+      color: #444;
+    }
+    #qrcode {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Scan the QR Code 🎉</h2>
+  <div id="qrcode"></div>
+
+  <script>
+    // Generate QR code that links to birthday.html
+    new QRCode(document.getElementById("qrcode"), {
+      text: "https://yourwebsite.com/google.html",
+      width: 200,
+      height: 200
+    });
+  </script>
+</body>
+</html>
